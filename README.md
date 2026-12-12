@@ -74,6 +74,13 @@ for (const p of ["day","week","minute","5"]) {
 
 2026-12-12 实测（周六，分时走收盘后缓存）：日 60 根 / 周 60 根 / 分时 267 点 / 5 分钟 56 根。
 
+## 已发布（2026-12-12）
+
+公开仓库：**https://github.com/longb0522-gif/dsh-stock-kline-panel**
+（commit `cdf24ca`，10 个文件；建仓用的是 `github_sync.py` 新增的 `create` 子命令，只走 api.github.com）
+
+安装：设置 → 插件 → 安装插件 → 填 `github.com/longb0522-gif/dsh-stock-kline-panel` → 重启 DSHM。
+
 ## 安装状态（2026-12-12）
 
 包已补成**可直接安装**的完整形态（`package.json` / `cordis.patch.yml` / `lib/index.js` /
