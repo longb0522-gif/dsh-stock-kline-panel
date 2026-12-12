@@ -1,6 +1,6 @@
 {
   "name": "dsh-stock-kline",
-  "version": "1.0.1-panel.1",
+  "version": "1.0.2-panel.1",
   "private": true,
   "description": "同花顺实时 K 线行情插件（本地化版）：对话背景 K 线皮肤 + 价格挂件 + 行情主面板；数据层已替换为本机面板通道 panel_market.py（PIRS/腾讯），不连任何外部行情域名。",
   "icon": "assets/icon.webp",
